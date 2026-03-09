@@ -1,0 +1,26 @@
+{
+  "name": "proofware2",
+  "version": "0.1.0",
+  "description": "Layer 2 ZK-Rollup framework for decentralised Proof of Useful Work",
+  "main": "sdk/src/index.ts",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "simulate": "npx ts-node simulation/factory_sim.ts",
+    "lint": "eslint sdk/src/**/*.ts"
+  },
+  "author": "Zhongli Dong",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.19.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.9.0",
+    "snarkjs": "^0.7.0"
+  }
+}
